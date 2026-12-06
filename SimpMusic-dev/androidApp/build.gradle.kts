@@ -22,7 +22,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.maxrave.simpmusic"
+        applicationId = "com.anbsolution.music"
         minSdk = 26
         targetSdk = 36
         versionCode =
@@ -104,7 +104,6 @@ android {
         }
         debug {
             isMinifyEnabled = false
-            applicationIdSuffix = ".dev"
             versionNameSuffix = "-dev"
         }
     }

@@ -1,0 +1,3 @@
+[submodule "SimpMusic-dev/core"]
+	path = SimpMusic-dev/core
+	url = https://github.com/maxrave-dev/core.git
